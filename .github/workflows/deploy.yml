@@ -78,10 +78,17 @@ jobs:
         working-directory: quartz-engine
         run: npx quartz plugin install
 
+      - name: Remove AI chat folders from content
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/content/copilot" "$GITHUB_WORKSPACE/content/.copilot" "$GITHUB_WORKSPACE/content/.opencode"
       - name: Build site
         working-directory: quartz-engine
         run: npx quartz build -d "$GITHUB_WORKSPACE/content"
 
+      - name: Enhance Excalidraw pan/zoom
+        run: |
+          cp "$GITHUB_WORKSPACE/.github-publish/excalidraw-zoom.js" quartz-engine/public/static/excalidraw-zoom.js
+          find quartz-engine/public -name "*.html" -print0 | xargs -0 -r sed -i 's#</body>#<script src="/matmatikgst1/static/excalidraw-zoom.js" defer></script></body>#'
       - uses: actions/upload-pages-artifact@v5
         with:
           path: quartz-engine/public
