@@ -2,6 +2,12 @@
 
 Këtu janë të gjitha detyrat e tipit **Vargjet Aritmetike dhe Limitet e Vargjeve** (gjetja e vargut aritmetik dhe njehsimi i limitit me $n \to \infty$), të ndara sipas varianteve:
 
+### Vizatim (Excalidraw)
+
+Vizatimi është **interaktiv**: tërhiq brenda tij për ta lëvizur, **scroll** ose butonat **+ / − / ↺** për zoom.
+
+![[93-excalidraw/Vargjetaritmetikethelimevargjeve.excalidraw]]
+
 ### 1. Varg aritmetik + limit
 
 - [[05 Vargjet Aritmetike dhe Limitet e Vargjeve/Varianti 1|Varianti 1]] — [[91 Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 1|zgjidhja]]: $3a_2 - a_4 = -2$, $a_3 + a_4 = 19$; $\lim \frac{3a_n}{\sqrt[3]{3n^3 + 5n^2 - 9}}$
