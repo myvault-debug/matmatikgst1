@@ -2,6 +2,10 @@
 
 Këtu janë të gjitha detyrat e tipit **Limitet e Funksioneve** ($\lim_{x \to a} f(x)$ — zëvendësime, faktorizime, thjeshtime ose racionalizime), të ndara sipas varianteve:
 
+### Vizatim (Excalidraw)
+
+![[93 Excalidraw/limitetefunksioneve.svg|700]]
+
 ### 1. Diferencë rrënjësh kubike mbi shprehje lineare (racionalizim / formulë për kubin)
 
 - [[06 Limitet e Funksioneve/Varianti 1|Varianti 1]] — *Grupi N3, detyra 3b*: $\lim_{x \to 3} \frac{\sqrt[3]{x} - \sqrt[3]{3}}{x - 3}$
