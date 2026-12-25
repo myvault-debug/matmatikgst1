@@ -2,6 +2,12 @@
 
 Këtu janë të gjitha detyrat e tipit **Grafikët** (skicimi i drejtëzave, parabolave dhe vlerave absolute), të ndara sipas varianteve:
 
+### Vizatim (Excalidraw)
+
+Vizatimi është **interaktiv**: tërhiq brenda tij për ta lëvizur, **scroll** ose butonat **+ / − / ↺** për zoom.
+
+![[93-excalidraw/grafiket1.excalidraw]]
+
 ### 1. Drejtëzat + Parabola
 
 - [[07 Grafiket/Varianti 1|Varianti 1]] — *15.02.2022, Grupi A1, #3 (4.jpeg)*: $y = \frac{7}{5}x$, $y = -\frac{6}{5}x + 9$; parabola $y = 2x^2 + 7x + 3$
