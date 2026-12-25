@@ -4,7 +4,7 @@ Këtu janë të gjitha detyrat e tipit **Limitet e Funksioneve** ($\lim_{x \to a
 
 ### Vizatim (Excalidraw)
 
-![[93-excalidraw/limitetefunksioneve.svg|700]]
+![Vizatim — Limitet e Funksioneve](../93-excalidraw/limitetefunksioneve.svg)
 
 ### 1. Diferencë rrënjësh kubike mbi shprehje lineare (racionalizim / formulë për kubin)
 
