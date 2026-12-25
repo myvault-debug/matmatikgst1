@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: matmatikGST5
+  pageTitle: matmatikGST6
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -12,7 +12,6 @@ configuration:
     - private
     - templates
     - .obsidian
-    - copilot
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
