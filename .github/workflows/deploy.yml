@@ -78,6 +78,9 @@ jobs:
         working-directory: quartz-engine
         run: npx quartz plugin install
 
+      - name: Remove AI chat folders from content
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/content/copilot" "$GITHUB_WORKSPACE/content/.copilot" "$GITHUB_WORKSPACE/content/.opencode"
       - name: Build site
         working-directory: quartz-engine
         run: npx quartz build -d "$GITHUB_WORKSPACE/content"
