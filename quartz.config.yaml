@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: matmatikGST4
+  pageTitle: matmatikGST5
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true

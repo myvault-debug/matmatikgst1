@@ -4,11 +4,11 @@ Këtu janë të gjitha detyrat e tipit **Limitet e Funksioneve** ($\lim_{x \to a
 
 ### Vizatim (Excalidraw)
 
-<div style="overflow-x:auto; border:1px solid var(--lightgray); border-radius:8px; padding:8px;">
-<img src="../93-excalidraw/limitetefunksioneve.svg" width="3600" style="width:3600px; max-width:none; height:auto;" alt="Vizatim — Limitet e Funksioneve">
-</div>
+Vizatimi është një fletë e tërë dorëshkrimi. Poshtë është i hapur **i plotë** në një kuti të zmadhuar (7000 px): lëviz brenda kutisë — tërhiq ose scroll, dhe **Shift + scroll** për anash — për të parë gjithë fletën nga e majta në të djathtë. Për ekran të plotë (zoom me Ctrl + scroll): [Hap vizatimin origjinal](../93-excalidraw/limitetefunksioneve.svg).
 
-[Hap vizatimin në madhësi të plotë](../93-excalidraw/limitetefunksioneve.svg)
+<div style="overflow:auto; max-height:78vh; border:1px solid var(--lightgray); border-radius:8px; background:#ffffff;">
+<img src="../93-excalidraw/limitetefunksioneve.svg" width="7000" style="width:7000px; max-width:none; height:auto; display:block;" alt="Vizatimi — Limitet e Funksioneve">
+</div>
 
 ### 1. Diferencë rrënjësh kubike mbi shprehje lineare (racionalizim / formulë për kubin)
 
